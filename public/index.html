@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎰 Casino Slots - In-Game Cash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎰 Casino Slots</h1>
+            <div class="balance-display">
+                <span class="balance-label">Balance:</span>
+                <span class="balance-amount" id="balance">1000</span>
+                <span class="currency">💰</span>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <div class="slots-machine">
+                <div class="slots-display">
+                    <div class="slot-reel" id="reel1">
+                        <div class="symbol">🍒</div>
+                    </div>
+                    <div class="slot-reel" id="reel2">
+                        <div class="symbol">🍋</div>
+                    </div>
+                    <div class="slot-reel" id="reel3">
+                        <div class="symbol">🍊</div>
+                    </div>
+                </div>
+                
+                <div class="bet-controls">
+                    <label for="betAmount">Bet Amount:</label>
+                    <div class="bet-input-group">
+                        <button class="bet-btn" data-amount="10">10</button>
+                        <button class="bet-btn" data-amount="25">25</button>
+                        <button class="bet-btn" data-amount="50">50</button>
+                        <button class="bet-btn" data-amount="100">100</button>
+                        <input type="number" id="betAmount" min="1" value="10" max="1000">
+                    </div>
+                </div>
+
+                <button class="spin-btn" id="spinBtn">SPIN</button>
+                
+                <div class="result-message" id="resultMessage"></div>
+            </div>
+
+            <div class="info-panel">
+                <h2>Payouts</h2>
+                <div class="payouts">
+                    <div class="payout-item">
+                        <span class="payout-symbols">🍒🍒🍒</span>
+                        <span class="payout-amount">3x</span>
+                    </div>
+                    <div class="payout-item">
+                        <span class="payout-symbols">🍋🍋🍋</span>
+                        <span class="payout-amount">3x</span>
+                    </div>
+                    <div class="payout-item">
+                        <span class="payout-symbols">🍊🍊🍊</span>
+                        <span class="payout-amount">3x</span>
+                    </div>
+                    <div class="payout-item">
+                        <span class="payout-symbols">💎💎💎</span>
+                        <span class="payout-amount">10x</span>
+                    </div>
+                    <div class="payout-item">
+                        <span class="payout-symbols">⭐⭐⭐</span>
+                        <span class="payout-amount">5x</span>
+                    </div>
+                    <div class="payout-item">
+                        <span class="payout-symbols">🎰🎰🎰</span>
+                        <span class="payout-amount">20x</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

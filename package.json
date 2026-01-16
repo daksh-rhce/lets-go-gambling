@@ -1,0 +1,13 @@
+{
+  "name": "gambling-game",
+  "version": "1.0.0",
+  "description": "In-game cash gambling game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
